@@ -3,7 +3,8 @@ title: "About"
 subtitle: "Jamie who?"
 layout: "about"
 kicker: "Playwright · Theatre Maker"
-
+aliases:
+  - /p/about-jamie.html
 hero_photo: uploads/Jamie.jpg
 hero_photo_alt: Jamie Lakritz
 hero_photo_badge: Jamie Lakritz

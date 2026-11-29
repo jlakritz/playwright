@@ -6,6 +6,8 @@ form_short: Drama
 logline: Winner of the 2017 Derek Jacobi Playwriting Award. Later staged at Theatre503.
 featured: true
 weight: 1
+aliases:
+  - /p/the-start-of-something.html
 now_playing: false
 licensing_status: licensed
 licensor: stagescripts

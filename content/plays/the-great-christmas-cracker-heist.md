@@ -6,6 +6,8 @@ form_short: Festive favourite
 logline: A favourite amongst amateur companies as a great alternative to panto.
 featured: true
 weight: 5
+aliases:
+  - /p/the-great-christmas-cracker-heist.html
 now_playing: true
 now_playing_detail: Detling Players, Detling Village Hall, 19–21 November 2026 |
   East Bergholt Dramatic Society, Constable Hall, 26-28 November 2026
