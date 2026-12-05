@@ -42,7 +42,7 @@
       {{ end }}
       <div class="spec-group">
         <span class="spec-label">Get in Touch</span>
-        <div class="spec-value"><a href="mailto:{{ site.Params.email }}">{{ site.Params.email }}</a></div>
+        <div class="spec-value"><a href="mailto:{{ site.Params.email }}" data-umami-event="about-contact-click">{{ site.Params.email }}</a></div>
       </div>
       <a href="mailto:{{ site.Params.email }}?subject=Hello" class="cta-button">Email Jamie</a>
     </aside>
