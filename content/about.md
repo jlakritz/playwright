@@ -1,24 +1,22 @@
 ---
-title: "About"
-subtitle: "Jamie who?"
-layout: "about"
-kicker: "Playwright · Theatre Maker"
-aliases:
-  - /p/about-jamie.html
+title: About
+subtitle: Jamie who?
+layout: about
+kicker: Playwright · Theatre Maker
 hero_photo: uploads/Jamie.jpg
 hero_photo_alt: Jamie Lakritz
 hero_photo_badge: Jamie Lakritz
-hero_photo_caption_left: 
-hero_photo_caption_right:
-
 credits:
-  - "Winner, **Best New Play**, Woking Drama Festival (regular winner)"
-  - "Winner, **Derek Jacobi Playwriting Award** — *The Start of Something*, 2017"
-  - "*The Start of Something* staged at **Theatre503**, London, directed by Sam Cox, starring Kate Isitt (BBC's *Coupling*)"
-  - "Trained in playwriting at the **National Theatre** under Ryan Craig"
-  - "Member, **Director's Cut Theatre's Writer's Club** (2021)"
-  - "Member, **Broken Silence Theatre's Playwright Hive** (2022)"
-  - "Founder, **Brightlight Theatre**"
+  - Winner, **Best New Play**, Woking Drama Festival (regular winner)
+  - Winner, **Derek Jacobi Playwriting Award** — *The Start of Something*, 2017
+  - "*The Aviary* selected in the SCDA's **Top 100 Plays**"
+  - >-
+    *The Start of Something* staged at **Theatre503**, London, directed by Sam
+    Cox, starring Kate Isitt (BBC's *Coupling*)
+  - Trained in playwriting at the **National Theatre** under Ryan Craig
+  - Member, **Director's Cut Theatre's Writer's Club** (2021)
+  - Member, **Broken Silence Theatre's Playwright Hive** (2022)
+  - Founder, **Brightlight Theatre**
 ---
 Jamie Lakritz is an award-winning British playwright whose work ranges from acclaimed festival dramas to crowd-pleasing Christmas comedies. His published plays include *The Start of Something*, *Of All the Things I Have Lost*, *Songkeeper*, and *The Great Christmas Cracker Heist*.
 
