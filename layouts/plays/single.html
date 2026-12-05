@@ -332,8 +332,6 @@
 
         {{ if eq .Params.licensing_status "licensed" }}
          
-        {{ $productionTitle := .Title }}
-
           {{ with .Params.licensing_links }}
             {{ range . }}
             <a
@@ -342,7 +340,7 @@
               rel="noopener noreferrer"
               class="cta-button"
               data-umami-event="licensing-link-click"
-              data-umami-event-play="{{ $productionTitle }}"
+              data-umami-event-play="{{ .Title }}"
             >
               {{ .link_text }} <span aria-hidden="true">&rarr;</span>
             </a>
@@ -355,7 +353,7 @@
             href="mailto:{{ site.Params.email }}?subject=Interest: {{ .Title }}"
             class="cta-button"
             data-umami-event="licensing-link-click"
-            data-umami-event-play="{{ $productionTitle }}"
+            data-umami-event-play="{{ .Title }}"
           >
             Register Interest <span aria-hidden="true">&rarr;</span>
           </a>
@@ -366,7 +364,7 @@
             href="mailto:{{ site.Params.email }}?subject=Perusal Script Request: {{ .Title }}"
             class="cta-button"
             data-umami-event="licensing-link-click"
-            data-umami-event-play="{{ $productionTitle }}"
+            data-umami-event-play="{{ .Title }}"
           >
             Request Script PDF <span aria-hidden="true">&rarr;</span>
           </a>
