@@ -325,6 +325,11 @@ content:
         type: string
       - name: subtitle
         type: string
+      - name: aliases
+        label: Aliases
+        type: string
+        list: true
+        description: Relative URLs that redirect to this page (e.g., /old-url)
       - name: layout
         default : about
         type: string
