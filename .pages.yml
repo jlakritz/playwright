@@ -12,6 +12,11 @@ content:
     type: file
     path: content/_index.md
     fields:
+      - name: aliases
+        label: Aliases
+        type: string
+        list: true
+        description: Relative URLs that redirect to this page (e.g., /old-url)
       - name: hero_kicker
         label: Hero Kicker (small label above the name)
         type: string
