@@ -1,6 +1,8 @@
 ---
 title: About
 subtitle: Jamie who?
+aliases:
+  - /p/about-jamie.html
 layout: about
 kicker: Playwright · Theatre Maker
 hero_photo: uploads/Jamie.jpg
