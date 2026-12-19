@@ -12,7 +12,7 @@ now_playing: false
 licensing_status: licensed
 licensor: lazybee
 licensing_links:
-  - url: https://www.lazybeescripts.co.uk/Scripts/Script.aspx?iSS=2826
+  - url: https://www.lazybeescripts.co.uk/Scripts/Results.aspx?iSc=3938
     link_text: View on Lazy Bee Scripts
 cast_size: TBC
 running_time: TBC
