@@ -1,16 +1,17 @@
 ---
 title: The Great Christmas Cracker Heist
+aliases:
+  - /p/the-great-christmas-cracker-heist.html
 year: "2016"
 genre: Popular Christmas comedy
 form_short: Festive favourite
 logline: A favourite amongst amateur companies as a great alternative to panto.
 featured: true
 weight: 5
-aliases:
-  - /p/the-great-christmas-cracker-heist.html
-now_playing: true
-now_playing_detail: Detling Players, Detling Village Hall, 19–21 November 2026 |
-  East Bergholt Dramatic Society, Constable Hall, 26-28 November 2026
+now_playing: false
+now_playing_detail: >-
+  Detling Players, Detling Village Hall, 19–21 November 2026 | East Bergholt
+  Dramatic Society, Constable Hall, 26-28 November 2026
 licensing_status: licensed
 licensor: lazybee
 licensing_links:
@@ -34,9 +35,10 @@ production_history: |-
   Beeston Players, Beeston, Nov 2022<br/>
   Brightlight Theatre, Frimley, Dec 2016
 reviews:
-  - excerpt: The script is wonderfully witty and the double twist at the end came as
-      a real surprise. The characters are recognisable and believable. The
-      comedy is very natural.
+  - excerpt: >-
+      The script is wonderfully witty and the double twist at the end came as a
+      real surprise. The characters are recognisable and believable. The comedy
+      is very natural.
     source: Kev Castle, reviewing Beeston Players production
     review_url: https://kevcastletheatrereviews.blogspot.com/2022/11/the-great-christmas-cracker-heist-by.html
 ---
