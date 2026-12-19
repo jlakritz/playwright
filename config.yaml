@@ -1,6 +1,6 @@
 baseURL: "https://jamielakritz.co.uk/"
 languageCode: "en-gb"
-title: "Jamie Lakritz — Playwright"
+title: "Jamie Lakritz · Playwright"
 
 # GitHub Pages serves from the repo root or /docs — this config
 # outputs a plain "public/" folder which the GitHub Actions workflow
